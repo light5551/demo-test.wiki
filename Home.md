@@ -1,1 +1,1 @@
-Welcome to the demo-test wiki! chik-chi-rik!123
+Welcome to the demo-test wiki! chik-chi-rik!1234
